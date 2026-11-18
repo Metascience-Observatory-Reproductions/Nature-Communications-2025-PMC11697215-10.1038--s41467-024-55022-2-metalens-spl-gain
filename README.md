@@ -11,6 +11,10 @@
 
 Dong E., Zhang T., Zhang J., Su X., Qu S., Ye X., Gao Z., Gao C., Hui J., Wang Z., Fang N. X., Zhang Y. "Soft Metalens for Broadband Ultrasonic Focusing through Aberration Layers." *Nature Communications* 2025; 16: 308. [doi:10.1038/s41467-024-55022-2](https://doi.org/10.1038/s41467-024-55022-2) · [Europe PMC](https://europepmc.org/article/PMC/PMC11697215).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Source Data file `41467_2024_55022_MOESM7_ESM.xlsx` is listed as "Source Data 3 - Figure 5E-F". Its single sheet holds two blocks:
@@ -166,7 +170,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by the National Key R&D program of China (Grant No. 2024YFD2401402, Y. Zhang), the Natural Science Foundation of Fujian Province of China (No.2022J02003, Y. Zhang), the Natural Science Foundation of China (Grant Nos: 62231011,12411530074, Y. Zhang), the National Natural Science Foundation of China (Grant No. 12074323, Y. Zhang), the Special Fund for Marine and Fishery Development of Xiamen (Grant No.20CZB015HJ01, Y. Zhang), the Water Conservancy Science and Technology Innovation Project of Guangdong (Grant No. 2020-16, Y. Zhang), the Major Science and Technology Project of Fujian (Grant No. 2021NZ033016, Y. Zhang). E. Dong want to thank Xiaohui Xu, Zhen Xiao and all Marine Bioinspired Acoustic Technology (MBAT) Lab members in Xiamen University for their helpful assistance in experiments. This work was supported by the Jockey Club Trust (Grant number GSP181, N. Fang) STEM Lab of Scalable and Sustainable Photonic Manufacturing in the University of Hong Kong. E. Dong, S. Qu, and N. Fang want to thank for startup funding from Materials Innovation Institute for Life Sciences and Energy (MILES), HKU-SIRI in Shenzhen to support this manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
